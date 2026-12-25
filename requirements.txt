@@ -1,6 +1,5 @@
-# Auf dem Raspberry Pi (Raspberry Pi OS) am besten per apt installieren:
+# Auf dem Raspberry Pi (Raspberry Pi OS) per apt installieren:
 #   sudo apt install python3-picamera2 python3-opencv python3-numpy
-# Auf einem normalen PC (nur mit --image, ohne Kamera):
+# Alternativ (ohne Kamera-Teil): pip install opencv-python numpy
 opencv-python
 numpy
-pytest
