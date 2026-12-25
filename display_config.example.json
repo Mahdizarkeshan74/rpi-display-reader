@@ -1,0 +1,6 @@
+{
+  "camera": {"exposure_us": 300, "gain": 1.5},
+  "image_size": {"w": 640, "h": 480},
+  "number_roi": {"x": 120, "y": 80, "w": 300, "h": 90},
+  "unit_roi": {"x": 440, "y": 90, "w": 100, "h": 60}
+}

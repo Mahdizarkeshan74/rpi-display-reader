@@ -1,0 +1,10 @@
+# Eigene Aufnahmen und Messdaten nicht ins Repository
+display_config.json
+calibration_frame.png
+templates_digits/
+templates_units/
+debug_*.png
+last_capture_*.jpg
+*.csv
+__pycache__/
+.pytest_cache/
