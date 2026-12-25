@@ -1,10 +1,7 @@
-# Eigene Aufnahmen und Messdaten nicht ins Repository
+# Eigene Aufnahmen, Templates und Konfiguration nicht ins Repository
 display_config.json
-calibration_frame.png
-templates_digits/
-templates_units/
-debug_*.png
-last_capture_*.jpg
+data/
+*.jpg
+*.png
 *.csv
 __pycache__/
-.pytest_cache/
